@@ -2,7 +2,7 @@
 [Intent](http://developer.android.com/intl/es/reference/android/content/Intent.html)
 
 
-`package is.example.activities;
+`package is.example.activities;'
 
 public class MainActivity extends ActionBarActivity {
     public static final String EXTRA_MESSAGE = "is.example.activities.MESSAGE";
@@ -12,4 +12,4 @@ public class MainActivity extends ActionBarActivity {
         intent.putExtra(EXTRA_MESSAGE, "My message!");
         startActivity(intent);
     }
-}`
+'}`
