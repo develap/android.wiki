@@ -2,15 +2,14 @@
 [Intent](http://developer.android.com/intl/es/reference/android/content/Intent.html)
 
 
-`public static final String EXTRA_MESSAGE = "com.example.desarrollo.adapter.MESSAGE";`
+package is.example.activities;
 
-`public class MainActivity extends ActionBarActivity {`
+public class MainActivity extends ActionBarActivity {
+    public static final String EXTRA_MESSAGE = "is.example.activities.MESSAGE";
 
-`Intent intent = new Intent(this, DistribucionGridViewActivity.class);``
-        `/* public Intent putExtra (String name, String value)``
-         `* Add extended data to the intent. The name must include a package prefix, for example the``
-         `* app com.android.contacts would use names like "com.android.contacts.ShowAll".``
-         `*/``
-        `intent.putExtra(EXTRA_MESSAGE, "Mi mensaje!");``
-        `startActivity(intent);``
-`}`
+    public void abrirDistributionGridView(View view) {
+        Intent intent = new Intent(this, SecondaryActivity.class);
+        intent.putExtra(EXTRA_MESSAGE, "My message!");
+        startActivity(intent);
+    }
+}
