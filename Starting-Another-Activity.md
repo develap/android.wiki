@@ -2,14 +2,13 @@
 [Intent](http://developer.android.com/intl/es/reference/android/content/Intent.html)
 
 
-`package is.example.activities;'
+package is.example.activities;
 
 public class MainActivity extends ActionBarActivity {
     public static final String EXTRA_MESSAGE = "is.example.activities.MESSAGE";
-
     public void abrirDistributionGridView(View view) {
         Intent intent = new Intent(this, SecondaryActivity.class);
         intent.putExtra(EXTRA_MESSAGE, "My message!");
         startActivity(intent);
     }
-'}`
+}
