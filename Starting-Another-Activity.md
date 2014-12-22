@@ -1,6 +1,9 @@
 [Starting Another Activity](http://developer.android.com/intl/es/training/basics/firstapp/starting-activity.html)
 [Intent](http://developer.android.com/intl/es/reference/android/content/Intent.html)
 
+# Actividad principal:
+
+Para simplificar, se han eliminado el método **onCreate(Bundle savedInstanceState)** de las Activity
 
 `package is.example.activities;`
 
@@ -13,3 +16,5 @@
         startActivity(intent);
     }
 `}`
+
+# Actividad secundaria:
