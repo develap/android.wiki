@@ -1,5 +1,5 @@
-Starting Another Activity
-ANTERIORSIGUIENTE
+[Starting Another Activity](http://developer.android.com/intl/es/training/basics/firstapp/starting-activity.html)
+
 THIS LESSON TEACHES YOU TO
 
 Respond to the Send Button
