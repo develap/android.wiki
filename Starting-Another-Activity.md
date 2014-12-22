@@ -1,7 +1,7 @@
 [Starting Another Activity](http://developer.android.com/intl/es/training/basics/firstapp/starting-activity.html)
 [Intent](http://developer.android.com/intl/es/reference/android/content/Intent.html)
 
-# Actividad principal:
+### Actividad principal:
 
 Para simplificar, se han eliminado el método **onCreate(Bundle savedInstanceState)** de las Activity
 
@@ -17,4 +17,11 @@ Para simplificar, se han eliminado el método **onCreate(Bundle savedInstanceSta
     }
 `}`
 
-# Actividad secundaria:
+Con **Intent** creamos la actividad
+Con **puExtra** ponemos los parámetros a enviar a la actividad SecondaryActivity
+
+Cuando se ejecute el método abrirDistributionGridView, por ejemplo a través de un botón, se creará el intent actividad SecondaryActivity, se definiran los parámetros a enviar y finalmente con startActivity(intent) se ejecutará la actividad.
+
+### Actividad secundaria:
+
+Lo primero que sucede al ejecutarse **SecondaryActivity** es invocar el método **onCreate(Bundle savedInstanceState)**
