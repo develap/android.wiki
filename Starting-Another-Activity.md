@@ -21,7 +21,9 @@ Para simplificar, se han eliminado el método **onCreate(Bundle savedInstanceSta
 `}`
 
 Con **Intent** creamos la actividad
-Con **puExtra** ponemos los parámetros a enviar a la actividad SecondaryActivity
+Con **putExtra** ponemos los parámetros a enviar a la actividad SecondaryActivity.
+
+Con el método putExtra() asociadmos method takes the key name in the first parameter and the value in the second parameter.
 
 Cuando se ejecute el método abrirDistributionGridView, por ejemplo a través de un botón, se creará el intent actividad SecondaryActivity, se definiran los parámetros a enviar y finalmente con startActivity(intent) se ejecutará la actividad.
 
