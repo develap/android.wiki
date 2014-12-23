@@ -7,6 +7,8 @@ A completar
 
 > Las clases típicas clases que usan adaptadores son  **ListView**, **GridView**, **Spinner** and **Gallery**. Estas clases ex 
 
+> **ListView** : es una vista (View) que muestra elementos en forma de lista vertical.
+
 
 https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
 
