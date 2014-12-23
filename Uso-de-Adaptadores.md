@@ -1,7 +1,7 @@
 ## Siquiendo la documentación de Android:
 
 A completar
-> Un objeto **Adapter** actúa como un puente entre un **AdapterView** y los datos subyacentes para la **View**. El **Adapter** proporciona acceso a los elementoss. El **Adapter** también es responsable de hacer un **View** para cada item.
+> Un objeto **Adapter** actúa como un puente entre un **AdapterView** y los datos subyacentes para la **View**. El **Adapter** proporciona acceso a los elementos. El **Adapter** también es responsable de hacer un **View** para cada item.
 
 > Un **AdapterView** es una vista cuyos hijos están determinados por un adaptador.
 
