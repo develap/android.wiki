@@ -1,3 +1,13 @@
+## Siquiendo la documentación de Android:
+
+A completar
+> Un objeto **Adapter** actúa como un puente entre un **AdapterView** y los datos subyacentes para la **View**. El **Adapter** proporciona acceso a los elementoss. El **Adapter** también es responsable de hacer un **View** para cada item.
+
+> Un **AdapterView** es una vista cuyos hijos están determinados por un adaptador.
+
+> Las clases típicas clases que usan adaptadores son  **ListView**, **GridView**, **Spinner** and **Gallery**. Estas clases ex 
+
+
 https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
 
 Si queremos poner dinámicamente información dentro nuestra View, tendremos que usar un Adapter.
