@@ -1,0 +1,9 @@
+# Displaying Card Flip Animations
+
+http://developer.android.com/training/animation/cardflip.html
+
+
+
+# Best Practices for User Interface
+
+http://developer.android.com/training/best-ui.html
